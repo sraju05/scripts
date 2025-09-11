@@ -17,6 +17,7 @@ Adds the users to the destination group.
 Removes the users from the source group.
 
 **2. Prerequisites**
+
 Before running this script, you will need:
 
 Python 3.x installed.
@@ -28,6 +29,7 @@ pip install requests
 A New Relic User API Key. This is a specific type of API key required for user management operations.
 
 **3. Setup**
+
 For security, the script is designed to read your New Relic User API Key from an environment variable. You must set this variable in your terminal session before running the script.
 
 On macOS / Linux:
@@ -44,7 +46,8 @@ $env:NEW_RELIC_API_KEY="YOUR_API_KEY_HERE"
 
 Replace "YOUR_API_KEY_HERE" with your actual New Relic User API key.
 
-**4. How to Run the Script**
+** 4. How to Run the Script **
+
 Save the script as move_nr_users.py.
 
 Open your terminal or command prompt.
@@ -67,7 +70,8 @@ Destination Group Name: The name of the group you want to move users to.
 
 The script will provide progress updates as it finds the domain, groups, and validates the users before performing the move.
 
-**5. Script Workflow**
+** 5. Script Workflow **
+
 The script follows a safe procedure to ensure users do not lose access during the transition:
 
 Fetch & Validate: It gathers all necessary IDs and checks for duplicate users.
