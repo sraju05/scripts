@@ -16,6 +16,8 @@ Adds the users to the destination group.
 
 Removes the users from the source group.
 
+** NOTE: ** This script does move the Account access or Group access or Administrative settings across the groups.
+
 ## 2. Prerequisites
 Before running this script, you will need:
 
