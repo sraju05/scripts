@@ -1,4 +1,4 @@
-##New Relic User Group Mover
+## New Relic User Group Mover
 **1. Overview**
 This Python script automates the process of moving users from one group to another within a specific New Relic authentication domain. It is designed to be run interactively from the command line.
 
