@@ -58,9 +58,8 @@ A group found in the old authentication domain cannot be matched by name in the 
 
 The new authentication domain already contains one or more existing grants.
 
-=========================================================================================
-# Helper script
+---
 
-## replicateGroups.py
+## Helper script - replicateGroups.py
 
 This script would replicate the groups from the source domain to destination auth domain
