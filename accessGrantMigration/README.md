@@ -57,6 +57,7 @@ Any required environment variable is missing.
 A group found in the old authentication domain cannot be matched by name in the new authentication domain.
 
 The new authentication domain already contains one or more existing grants.
+```bash
 
 ---
 
