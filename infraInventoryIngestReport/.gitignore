@@ -1,0 +1,17 @@
+# Secrets: contains API keys
+accounts.csv
+*.key
+
+# Customer data produced by the script
+out/
+out_*/
+errors.csv
+infra_*.csv
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
